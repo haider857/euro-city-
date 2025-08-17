@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+  font-family: Arial, sans-serif;
+}
+#hud {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  color: white;
+  font-size: 20px;
+}
+#minimap {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  border: 2px solid white;
+  background: #111;
+}
+#controls {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+}
+#stick {
+  width: 100px; height: 100px;
+  border: 2px solid white;
+  border-radius: 50%;
+  position: relative;
+  touch-action: none;
+}
+#nub {
+  width: 40px; height: 40px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 30px; left: 30px;
+}
+#btnA, #btnB {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  width: 60px; height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: red;
+  color: white;
+  font-size: 24px;
+  margin-left: 20px;
+}
+#btnB {
+  right: 120px;
+  background: blue;
+}
+#toast {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  opacity: 0;
+  transition: opacity 0.5s;
+}

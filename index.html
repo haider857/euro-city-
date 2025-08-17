@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Euro City Quest</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1e90ff">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <canvas id="minimap" width="200" height="200"></canvas>
+  <div id="hud">
+    <span>💰: <span id="money">0</span></span>
+    <span>🚔: <span id="wanted">0</span></span>
+  </div>
+  <div id="controls">
+    <div id="stick"><div id="nub"></div></div>
+    <button id="btnA">A</button>
+    <button id="btnB">B</button>
+  </div>
+  <div id="toast"></div>
+  <script src="game.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js")
+        .then(() => console.log("✅ Service Worker registered"))
+        .catch(err => console.error("SW failed:", err));
+    }
+  </script>
+</body>
+</html>
